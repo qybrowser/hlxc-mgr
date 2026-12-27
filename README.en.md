@@ -34,7 +34,7 @@ An open-source workbench for automating operations across many platforms. From o
 | Workflow | Platforms |
 | --- | --- |
 | Product listing, product sync | Xianyu, Taobao, Pinduoduo |
-| IM customer service (with [agentServe](https://gitee.com/usefullc/agent-serve)) | Xianyu, Pinduoduo |
+| IM customer service (with [agentServe](https://github.com/qybrowser/agent-serve)) | Xianyu, Pinduoduo |
 | Multi-platform posting | Xiaohongshu, Douyin, WeChat Official Accounts, Toutiao, Baijiahao, Zhihu, Xianyu |
 | Lead finding from comments | Xiaohongshu, Douyin |
 | Recruitment collection, job keyword filter | BOSS Zhipin |
@@ -100,7 +100,7 @@ git clone https://github.com/qybrowser/qiyuanbrowser.git
 cd hlxc-mgr
 ```
 
-In mainland China you can use `https://gitee.com/usefullc/hlxc-mgr.git` for the first one. If the SDK lives elsewhere, set `HLXC_QIYUAN_ROOT` to the qiyuanbrowser folder.
+In mainland China you can use the Gitee mirror `https://gitee.com/usefullc/hlxc-mgr.git` for the first one. If the SDK lives elsewhere, set `HLXC_QIYUAN_ROOT` to the qiyuanbrowser folder.
 
 ### Step 3: Install dependencies and build the UI
 
@@ -208,7 +208,7 @@ Some tests need Chrome: set `HLXC_TEST_CHROME` to chrome.exe, otherwise they are
 
 ### Optional: IM customer service
 
-The IM 智能客服 workflow asks [agentServe](https://gitee.com/usefullc/agent-serve) for replies. Deploy agentServe, create a key under its 系统设置 → API Key, then put this in `var/agentserve.env` here and restart the server:
+The IM 智能客服 workflow asks [agentServe](https://github.com/qybrowser/agent-serve) for replies. Deploy agentServe, create a key under its 系统设置 → API Key, then put this in `var/agentserve.env` here and restart the server:
 
 ```text
 AGENTSERVE_URL=http://127.0.0.1:8001
@@ -246,8 +246,9 @@ Logs: `%APPDATA%\hlxc_mgr\logs\server.log` and `client.log`. See the [manual](do
 
 ## Community
 
-- Bugs and feature requests: [GitHub Issues](https://github.com/qybrowser/hlxc-mgr/issues) · [Gitee Issues](https://gitee.com/usefullc/hlxc-mgr/issues)
+- Bugs and feature requests: [GitHub Issues](https://github.com/qybrowser/hlxc-mgr/issues)
 - Questions and ideas: [GitHub Discussions](https://github.com/qybrowser/hlxc-mgr/discussions)
+- Mirror for mainland China: [Gitee](https://gitee.com/usefullc/hlxc-mgr), kept in sync
 - When reporting a problem, include your Windows and Python versions, the steps to reproduce and the relevant log lines (remove accounts, keys and other private data first).
 
 Pull requests are welcome. See [workflow development](docs/workflows.md) to add a workflow.

@@ -34,7 +34,7 @@
 | 流程 | 平台 |
 | --- | --- |
 | 电商商品上架、电商商品同步 | 闲鱼、淘宝、拼多多 |
-| IM 智能客服（需配合 [agentServe](https://gitee.com/usefullc/agent-serve)） | 闲鱼、拼多多 |
+| IM 智能客服（需配合 [agentServe](https://github.com/qybrowser/agent-serve)） | 闲鱼、拼多多 |
 | 多平台稿件发布 | 小红书、抖音、微信公众号、今日头条、百家号、知乎、闲鱼 |
 | 多平台拓客（评论意向识别） | 小红书、抖音 |
 | BOSS 招聘信息采集、岗位关键词筛选 | BOSS 直聘 |
@@ -98,7 +98,7 @@ git clone https://github.com/qybrowser/qiyuanbrowser.git
 cd hlxc-mgr
 ```
 
-国内网络可以把第一个地址换成 `https://gitee.com/usefullc/hlxc-mgr.git`。如果 SDK 放在别处，设置环境变量 `HLXC_QIYUAN_ROOT` 指向 qiyuanbrowser 目录。
+国内网络可以把第一个地址换成 Gitee 镜像 `https://gitee.com/usefullc/hlxc-mgr.git`。如果 SDK 放在别处，设置环境变量 `HLXC_QIYUAN_ROOT` 指向 qiyuanbrowser 目录。
 
 ### 第 3 步：安装依赖并构建界面
 
@@ -208,7 +208,7 @@ python -m unittest discover -s tests -t .
 
 ### 可选：接入 IM 智能客服
 
-「IM 智能客服」流程调用 [agentServe 电商智能客服](https://gitee.com/usefullc/agent-serve) 生成回复。部署 agentServe 后，在其「系统设置 → API Key」创建 Key，然后在本项目的 `var/agentserve.env` 写入：
+「IM 智能客服」流程调用 [agentServe 电商智能客服](https://github.com/qybrowser/agent-serve) 生成回复。部署 agentServe 后，在其「系统设置 → API Key」创建 Key，然后在本项目的 `var/agentserve.env` 写入：
 
 ```text
 AGENTSERVE_URL=http://127.0.0.1:8001
@@ -248,8 +248,9 @@ AGENTSERVE_API_KEY=你的 Key
 
 ## 联系与讨论
 
-- 问题反馈和功能建议：[GitHub Issues](https://github.com/qybrowser/hlxc-mgr/issues) · [Gitee Issues](https://gitee.com/usefullc/hlxc-mgr/issues)
+- 问题反馈和功能建议：[GitHub Issues](https://github.com/qybrowser/hlxc-mgr/issues)
 - 使用经验和想法交流：[GitHub Discussions](https://github.com/qybrowser/hlxc-mgr/discussions)
+- 国内镜像：[Gitee](https://gitee.com/usefullc/hlxc-mgr)，内容与本仓库同步
 - 提交问题时请附上 Windows 和 Python 版本、复现步骤，以及日志中相关的几行（请先删去账号、Key 等隐私信息）。
 
 欢迎提交 Pull Request。新增流程的方法见[流程开发](docs/workflows.md)。
