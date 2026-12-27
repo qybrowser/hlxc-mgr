@@ -1,0 +1,177 @@
+{
+  "id": "social.prospects",
+  "name": "多平台拓客",
+  "version": "1.0.3",
+  "description": "在小红书、抖音按关键词或作品链接读取评论，筛选意向用户并保留帖子和评论上下文。仅采集，不发布、不私信。",
+  "platforms": [
+    "xiaohongshu",
+    "douyin"
+  ],
+  "requires_login": true,
+  "callback": "prospects",
+  "output": "意向用户与评论",
+  "timeout": 3600,
+  "params": {
+    "platform": {
+      "type": "select",
+      "label": "采集平台",
+      "choices": [
+        "小红书",
+        "抖音"
+      ],
+      "default": "小红书"
+    },
+    "source_type": {
+      "type": "select",
+      "label": "输入类型",
+      "choices": [
+        "关键词",
+        "作品链接"
+      ],
+      "default": "关键词"
+    },
+    "sources": {
+      "type": "textarea",
+      "label": "搜索关键词 / 作品链接"
+    },
+    "post_limit": {
+      "type": "number",
+      "label": "每个搜索最多作品数",
+      "min": 1,
+      "max": 30,
+      "default": 3
+    },
+    "comment_limit": {
+      "type": "number",
+      "label": "每篇最多读取评论数",
+      "min": 1,
+      "max": 200,
+      "default": 20
+    },
+    "sort": {
+      "type": "select",
+      "label": "排序依据",
+      "choices": [
+        "综合",
+        "最新",
+        "最多点赞",
+        "最多评论",
+        "最多收藏"
+      ],
+      "default": "综合"
+    },
+    "kind": {
+      "type": "select",
+      "label": "作品类型",
+      "choices": [
+        "不限",
+        "视频",
+        "图文"
+      ],
+      "default": "不限"
+    },
+    "published": {
+      "type": "select",
+      "label": "发布时间",
+      "choices": [
+        "不限",
+        "一天内",
+        "一周内",
+        "半年内"
+      ],
+      "default": "不限"
+    },
+    "scope": {
+      "type": "select",
+      "label": "搜索范围",
+      "choices": [
+        "不限",
+        "已看过",
+        "未看过",
+        "已关注",
+        "关注的人",
+        "最近看过",
+        "还未看过"
+      ],
+      "default": "不限"
+    },
+    "location": {
+      "type": "select",
+      "label": "位置距离",
+      "choices": [
+        "不限",
+        "同城",
+        "附近"
+      ],
+      "default": "不限"
+    },
+    "duration": {
+      "type": "select",
+      "label": "视频时长",
+      "choices": [
+        "不限",
+        "1分钟以下",
+        "1-5分钟",
+        "5分钟以上"
+      ],
+      "default": "不限"
+    },
+    "recent": {
+      "type": "select",
+      "label": "评论时间",
+      "choices": [
+        "不限",
+        "24小时内",
+        "7天内",
+        "30天内"
+      ],
+      "default": "不限"
+    },
+    "regions": {
+      "type": "text",
+      "label": "评论 IP 属地",
+      "required": false,
+      "default": ""
+    },
+    "analysis": {
+      "type": "select",
+      "label": "意向分析",
+      "choices": [
+        "本地关键词",
+        "人工分析",
+        "DeepSeek 智能分析"
+      ],
+      "default": "本地关键词"
+    },
+    "product": {
+      "type": "text",
+      "label": "产品 / 服务",
+      "required": false,
+      "default": ""
+    },
+    "target": {
+      "type": "textarea",
+      "label": "目标客户与筛选要求",
+      "required": false,
+      "default": "正在询问价格、渠道、服务条件或表达明确需求的用户"
+    },
+    "include": {
+      "type": "textarea",
+      "label": "意向词",
+      "required": false,
+      "default": "多少钱，怎么收费，价格，预算，报价，想要，求推荐，求购，想买，怎么买，链接，能做吗，怎么联系，求助，求介绍，哪里买，求个，求带，需要，想找，怎么下单，蹲一个，求分享"
+    },
+    "exclude": {
+      "type": "text",
+      "label": "排除词",
+      "required": false,
+      "default": "接单，承接，私我，找我，代做，招代理，不需要，不想买，已解决"
+    },
+    "instructions": {
+      "type": "textarea",
+      "label": "补充分析说明",
+      "required": false,
+      "default": ""
+    }
+  }
+}

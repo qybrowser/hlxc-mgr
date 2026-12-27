@@ -1,0 +1,26 @@
+{
+  "id": "boss.jobs",
+  "name": "岗位关键词筛选",
+  "platforms": [
+    "boss"
+  ],
+  "description": "按关键词筛选手动导入的岗位描述，保留匹配依据。",
+  "output": "岗位库",
+  "version": "1.0.0",
+  "params": {
+    "lines": {
+      "label": "岗位描述（每行一条）",
+      "type": "textarea"
+    },
+    "keywords": {
+      "label": "关键词（逗号分隔）",
+      "type": "text",
+      "default": "Python,后端"
+    },
+    "all": {
+      "label": "要求全部关键词匹配",
+      "type": "switch",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ecom.sync",
+  "name": "电商商品同步",
+  "version": "1.0.0",
+  "description": "把闲鱼、拼多多店铺的店铺信息、在售商品和近期订单同步到电商智能客服，客服回答顾客时据此查商品和订单。只读取平台页面自己加载的数据，不修改店铺里的任何内容。不同步买家手机号、收货地址和真实姓名。可设为定时任务，定期刷新。",
+  "platforms": [
+    "xianyu",
+    "pdd"
+  ],
+  "output": "商品同步结果",
+  "requires_login": true,
+  "callback": "ecomsync",
+  "timeout": 1800,
+  "params": {
+    "sync_products": {
+      "label": "同步在售商品（平台上不再在售的商品，在智能客服里标记为下架）",
+      "type": "switch",
+      "default": true
+    },
+    "sync_orders": {
+      "label": "同步订单",
+      "type": "switch",
+      "default": true
+    },
+    "order_days": {
+      "label": "订单时间范围：最近几天（拼多多订单页最多查 90 天）",
+      "type": "number",
+      "min": 1,
+      "max": 90,
+      "default": 30
+    }
+  }
+}

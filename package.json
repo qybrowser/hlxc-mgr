@@ -1,0 +1,21 @@
+{
+  "name": "hlxc-mgr",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "brand": "node tools/brand.mjs",
+    "build": "vue-tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.468.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "prettier": "^3.10.3",
+    "typescript": "~5.8.3",
+    "vite": "^6.0.7",
+    "vue-tsc": "^2.2.10"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "media.drafts",
+  "name": "多平台稿件发布",
+  "version": "2.1.1",
+  "description": "共用一份稿件，按账号分发到小红书和抖音。可见范围、定时发布和存草稿两个平台统一设置；可以只存稿、上传预览、存为平台草稿或正式发布。",
+  "platforms": [
+    "xiaohongshu",
+    "douyin",
+    "wechat_mp",
+    "toutiao",
+    "baijiahao",
+    "zhihu",
+    "xianyu"
+  ],
+  "output": "稿件库与发布结果",
+  "login_switch": "online",
+  "callback": "publish",
+  "timeout": 3600,
+  "params": {
+    "online": {
+      "type": "switch",
+      "label": "使用平台编辑器",
+      "default": false
+    },
+    "submit": {
+      "type": "switch",
+      "label": "正式发布",
+      "default": false
+    },
+    "kind": {
+      "label": "媒体类型",
+      "type": "select",
+      "choices": [
+        "文本",
+        "图文",
+        "视频"
+      ],
+      "default": "文本"
+    },
+    "title": {
+      "label": "标题",
+      "type": "text"
+    },
+    "body": {
+      "label": "正文",
+      "type": "textarea"
+    },
+    "topics": {
+      "type": "text",
+      "label": "话题",
+      "required": false
+    },
+    "assets": {
+      "type": "multi",
+      "custom": true,
+      "required": false,
+      "default": [],
+      "label": "图片或视频"
+    },
+    "filenames": {
+      "type": "textarea",
+      "label": "素材名",
+      "required": false
+    },
+    "draft": {
+      "type": "switch",
+      "label": "存为平台草稿",
+      "default": false
+    },
+    "scope": {
+      "label": "可见范围",
+      "type": "select",
+      "choices": [
+        "公开",
+        "好友可见",
+        "仅自己可见"
+      ],
+      "default": "公开"
+    },
+    "schedule": {
+      "label": "定时发布时间",
+      "type": "text",
+      "required": false
+    },
+    "xhs_copy": {
+      "type": "switch",
+      "label": "允许正文复制",
+      "default": true
+    },
+    "dy_save": {
+      "type": "switch",
+      "label": "允许保存作品",
+      "default": true
+    },
+    "dy_summary": {
+      "label": "抖音文章摘要",
+      "type": "text",
+      "required": false
+    },
+    "xhs_style": {
+      "type": "select",
+      "label": "小红书长文封面",
+      "choices": [
+        "清晰明朗",
+        "手帐书写",
+        "文艺清新",
+        "轻感明快",
+        "杂志先锋",
+        "理性现代",
+        "涂鸦马克",
+        "线条复古",
+        "优雅几何"
+      ],
+      "default": "清晰明朗"
+    },
+    "xhs_intro": {
+      "label": "小红书长文简介",
+      "type": "textarea",
+      "required": false
+    }
+  }
+}

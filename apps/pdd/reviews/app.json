@@ -1,0 +1,31 @@
+{
+  "id": "pdd.reviews",
+  "name": "订单复核登记",
+  "platforms": [
+    "pdd"
+  ],
+  "description": "从当前店铺的订单清单中选取一条记录，保存复核意见。",
+  "output": "复核记录",
+  "version": "1.0.0",
+  "params": {
+    "order": {
+      "label": "来源订单",
+      "type": "record",
+      "source": "pdd.orders"
+    },
+    "status": {
+      "label": "复核结果",
+      "type": "select",
+      "choices": [
+        "通过",
+        "待补充资料"
+      ],
+      "default": "通过"
+    },
+    "comment": {
+      "type": "text",
+      "label": "备注",
+      "required": false
+    }
+  }
+}

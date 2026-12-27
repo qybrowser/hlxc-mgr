@@ -1,0 +1,1 @@
+mysql+pymysql://root:hlxc-local-pass@127.0.0.1:3306/hlxc_mgr?charset=utf8mb4

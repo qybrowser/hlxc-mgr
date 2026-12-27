@@ -1,0 +1,61 @@
+{
+  "id": "ecom.listings",
+  "name": "电商商品上架",
+  "version": "2.0.0",
+  "description": "通用商品上架：一个任务勾选闲鱼、淘宝、拼多多账号，即可把同一件商品一键发布到三个平台。只需选择图片文件夹、填写商品描述和价格库存；各平台的标题、商品描述由 AI 生成，淘宝、拼多多的类目和商品属性由 AI 从平台给出的候选和选项中识别后自动填写，闲鱼的分类由闲鱼按描述识别。品牌一律选「无品牌」，描述里的品牌名会写进标题。商品描述会发送给 AI。",
+  "platforms": [
+    "xianyu",
+    "taobao",
+    "pdd"
+  ],
+  "output": "商品上架结果",
+  "requires_login": true,
+  "callback": "listings",
+  "timeout": 1800,
+  "params": {
+    "publish_mode": {
+      "label": "发布方式（闲鱼网页版没有草稿箱：选「保存到草稿」时闲鱼只填好表单不发布，并保留标签页）",
+      "type": "select",
+      "choices": [
+        "保存到草稿",
+        "直接发布"
+      ],
+      "default": "保存到草稿"
+    },
+    "images_dir": {
+      "label": "商品主图文件夹（执行电脑上的路径；按文件名排序取前 5 张）",
+      "type": "folder"
+    },
+    "detail_dir": {
+      "label": "商品详情图文件夹（可选；不填时主图文件夹里文件名含 detail/详情 的图片作为详情图）",
+      "type": "folder",
+      "required": false
+    },
+    "description": {
+      "label": "商品描述（品牌、品名、材质、规格、卖点、适用人群等，AI 据此生成标题和描述并识别类目属性）",
+      "type": "textarea",
+      "default": "启元品牌316不锈钢真空保温杯，容量500ml，一键弹盖，双层真空12小时保温，PP材质杯盖，不带茶隔，男女通用，适合通勤、办公、出游。全新，盒装发货，产地中国大陆。"
+    },
+    "price": {
+      "label": "售价（元）",
+      "type": "number",
+      "min": 1,
+      "max": 99999,
+      "default": 59
+    },
+    "original_price": {
+      "label": "原价/参考价（元）",
+      "type": "number",
+      "min": 2,
+      "max": 99999,
+      "default": 99
+    },
+    "stock": {
+      "label": "库存",
+      "type": "number",
+      "min": 1,
+      "max": 99999,
+      "default": 5
+    }
+  }
+}

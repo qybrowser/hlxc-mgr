@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / build output
+node_modules/
+dist/
+
+# Local data, keys and logs: never publish
+var/
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.dpapi
+first-login.txt
+
+# Editors and assistants
+.idea/
+.vscode/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+
+# HumanInput build output and the large optional MIME engine
+client/HumanInputClient/bin/
+client/HumanInputClient/obj/
+client/HumanInputClient/mime/_internal/
+client/HumanInputClient/mime/models/
+client/HumanInputClient/mime/*.exe

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "types": [
+      "vite/client"
+    ]
+  },
+  "include": [
+    "shared/**/*.ts",
+    "shared/**/*.vue",
+    "apps/**/*.vue",
+    "client/ui/**/*.ts",
+    "client/ui/**/*.vue",
+    "server/ui/**/*.ts",
+    "server/ui/**/*.vue"
+  ]
+}
