@@ -250,6 +250,9 @@ Logs: `%APPDATA%\hlxc_mgr\logs\server.log` and `client.log`. See the [manual](do
 - Questions and ideas: [GitHub Discussions](https://github.com/qybrowser/hlxc-mgr/discussions)
 - Mirror for mainland China: [Gitee](https://gitee.com/usefullc/hlxc-mgr), kept in sync
 - When reporting a problem, include your Windows and Python versions, the steps to reproduce and the relevant log lines (remove accounts, keys and other private data first).
+- Or scan to add the author on WeChat:
+
+<img src="docs/images/wechat.jpg" alt="Author's WeChat QR code" width="180">
 
 Pull requests are welcome. See [workflow development](docs/workflows.md) to add a workflow.
 

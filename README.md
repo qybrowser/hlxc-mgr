@@ -252,6 +252,9 @@ AGENTSERVE_API_KEY=你的 Key
 - 使用经验和想法交流：[GitHub Discussions](https://github.com/qybrowser/hlxc-mgr/discussions)
 - 国内镜像：[Gitee](https://gitee.com/usefullc/hlxc-mgr)，内容与本仓库同步
 - 提交问题时请附上 Windows 和 Python 版本、复现步骤，以及日志中相关的几行（请先删去账号、Key 等隐私信息）。
+- 也可以扫码加作者微信交流：
+
+<img src="docs/images/wechat.jpg" alt="作者微信二维码" width="180">
 
 欢迎提交 Pull Request。新增流程的方法见[流程开发](docs/workflows.md)。
 
